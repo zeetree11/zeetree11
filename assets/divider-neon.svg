@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 16" width="900" height="16" role="img" aria-label="Neon Divider">
+  <defs>
+    <linearGradient id="divGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="20%" stop-color="#00F5D4">
+        <animate attributeName="stop-color" values="#00F5D4;#00BBF9;#9B5DE5;#F15BB5;#00F5D4" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#9B5DE5">
+        <animate attributeName="stop-color" values="#9B5DE5;#F15BB5;#00F5D4;#00BBF9;#9B5DE5" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="80%" stop-color="#F15BB5">
+        <animate attributeName="stop-color" values="#F15BB5;#00F5D4;#00BBF9;#9B5DE5;#F15BB5" dur="5s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="7" width="900" height="2.2" rx="1" fill="url(#divGrad)"/>
+  <rect x="-120" y="5" width="120" height="6" rx="3" fill="#FFFFFF" fill-opacity="0.75">
+    <animate attributeName="x" from="-120" to="920" dur="3.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>

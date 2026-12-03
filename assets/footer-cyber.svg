@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 72" width="900" height="72" role="img" aria-label="Cyberpunk Animated Footer">
+  <defs>
+    <linearGradient id="footCycle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4">
+        <animate attributeName="stop-color" values="#00F5D4;#00BBF9;#9B5DE5;#F15BB5;#FEE440;#00F5D4" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#9B5DE5">
+        <animate attributeName="stop-color" values="#9B5DE5;#F15BB5;#FEE440;#00F5D4;#00BBF9;#9B5DE5" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F15BB5">
+        <animate attributeName="stop-color" values="#F15BB5;#FEE440;#00F5D4;#00BBF9;#9B5DE5;#F15BB5" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="896" height="68" rx="10" fill="#060B14" stroke="url(#footCycle)" stroke-width="1.5"/>
+  <path d="M 2 52 Q 225 32 450 52 T 898 52 L 898 70 L 2 70 Z" fill="url(#footCycle)" fill-opacity="0.12">
+    <animate attributeName="d"
+      values="M 2 52 Q 225 32 450 52 T 898 52 L 898 70 L 2 70 Z;
+              M 2 52 Q 225 66 450 48 T 898 52 L 898 70 L 2 70 Z;
+              M 2 52 Q 225 32 450 52 T 898 52 L 898 70 L 2 70 Z"
+      dur="5s" repeatCount="indefinite"/>
+  </path>
+  <text x="450" y="38" text-anchor="middle" font-family="Cascadia Code, JetBrains Mono, Consolas, monospace" font-size="13" font-weight="700" letter-spacing="2.4" fill="url(#footCycle)">
+    // EOF · BUILD DURABLE AGENTS, NOT FRAGILE WRAPPERS · ZEETREE11 //
+  </text>
+</svg>
