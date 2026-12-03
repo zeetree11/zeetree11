@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 285" width="900" height="285" role="img" aria-label="zeetree11 Mechanical HUD Focus Console">
+  <defs>
+    <!-- Continuous color-cycling plasma accent -->
+    <linearGradient id="mechCycle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4">
+        <animate attributeName="stop-color" values="#00F5D4;#00BBF9;#9B5DE5;#F15BB5;#FEE440;#00F5D4" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#00BBF9">
+        <animate attributeName="stop-color" values="#00BBF9;#9B5DE5;#F15BB5;#FEE440;#00F5D4;#00BBF9" dur="7s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#F15BB5">
+        <animate attributeName="stop-color" values="#F15BB5;#FEE440;#00F5D4;#00BBF9;#9B5DE5;#F15BB5" dur="7s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <!-- Brushed dark titanium chassis gradient -->
+    <linearGradient id="steelBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="50%" stop-color="#0B111E"/>
+      <stop offset="100%" stop-color="#080D17"/>
+    </linearGradient>
+
+    <!-- Metallic header plate -->
+    <linearGradient id="plateHeader" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A2436"/>
+      <stop offset="50%" stop-color="#141C2B"/>
+      <stop offset="100%" stop-color="#1A2436"/>
+    </linearGradient>
+
+    <!-- Industrial hazard stripe pattern -->
+    <pattern id="hazardStripe" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="12" fill="#1E293B"/>
+      <rect x="6" width="6" height="12" fill="#0B111E"/>
+    </pattern>
+
+    <!-- Subtle carbon micro-grid -->
+    <pattern id="carbonGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 16 0 L 0 0 0 16" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Hex bolt symbol -->
+    <g id="hexBolt">
+      <polygon points="0,-6 5.2,-3 5.2,3 0,6 -5.2,3 -5.2,-3" fill="#1E293B" stroke="#475569" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#090E17" stroke="#64748B" stroke-width="0.8"/>
+      <line x1="-2" y1="0" x2="2" y2="0" stroke="#94A3B8" stroke-width="0.8"/>
+    </g>
+
+    <!-- 8-tooth mechanical gear -->
+    <g id="gearLarge">
+      <path d="M-4,-20 L4,-20 L5,-15 L9,-13 L13,-16 L18,-11 L15,-7 L16,-3 L20,-2 L20,6 L16,7 L15,11 L18,15 L13,20 L9,17 L5,19 L4,23 L-4,23 L-5,19 L-9,17 L-13,20 L-18,15 L-15,11 L-16,7 L-20,6 L-20,-2 L-16,-3 L-15,-7 L-18,-11 L-13,-16 L-9,-13 L-5,-15 Z"
+            transform="translate(0,-1.5)" fill="#162032" stroke="#334155" stroke-width="1.2"/>
+      <circle cx="0" cy="0" r="10" fill="#0B111E" stroke="url(#mechCycle)" stroke-width="1.3"/>
+      <circle cx="0" cy="0" r="3.5" fill="#475569"/>
+    </g>
+    <g id="gearSmall">
+      <path d="M-3,-13 L3,-13 L4,-9 L7,-8 L10,-10 L13,-6 L10,-3 L11,0 L14,1 L14,5 L10,6 L9,9 L11,12 L7,15 L4,12 L1,13 L0,16 L-4,16 L-5,13 L-8,12 L-11,14 L-14,10 L-11,7 L-12,4 L-15,3 L-15,-1 L-11,-2 L-10,-5 L-12,-8 L-8,-11 L-5,-9 L-3,-10 Z"
+            transform="translate(0,-1.5)" fill="#162032" stroke="#334155" stroke-width="1.1"/>
+      <circle cx="0" cy="0" r="5.5" fill="#0B111E" stroke="#64748B" stroke-width="1"/>
+      <circle cx="0" cy="0" r="2" fill="#00F5D4"/>
+    </g>
+  </defs>
+
+  <style>
+    .mono { font-family: "Cascadia Code", "JetBrains Mono", Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+  </style>
+
+  <!-- Outer Chamfered Mecha Armor Chassis -->
+  <polygon points="22,3 878,3 897,22 897,263 878,282 22,282 3,263 3,22"
+           fill="url(#steelBg)" stroke="#334155" stroke-width="2"/>
+  <polygon points="26,8 874,8 892,26 892,259 874,277 26,277 8,259 8,26"
+           fill="url(#carbonGrid)" stroke="url(#mechCycle)" stroke-width="1.2" stroke-opacity="0.78"/>
+
+  <!-- Left & Right Armor Side Clamps -->
+  <path d="M 3 85 L 11 93 L 11 192 L 3 200 Z" fill="url(#mechCycle)" fill-opacity="0.85"/>
+  <path d="M 897 85 L 889 93 L 889 192 L 897 200 Z" fill="url(#mechCycle)" fill-opacity="0.85"/>
+
+  <!-- Top Industrial Header Plate -->
+  <polygon points="26,8 874,8 886,20 886,48 14,48 14,20" fill="url(#plateHeader)" stroke="#1E293B" stroke-width="1"/>
+  <rect x="44" y="16" width="52" height="22" rx="2" fill="url(#hazardStripe)" stroke="#334155" stroke-width="0.8"/>
+  <rect x="804" y="16" width="52" height="22" rx="2" fill="url(#hazardStripe)" stroke="#334155" stroke-width="0.8"/>
+
+  <!-- Corner Hex Bolts -->
+  <use href="#hexBolt" x="25" y="27"/>
+  <use href="#hexBolt" x="875" y="27"/>
+  <use href="#hexBolt" x="25" y="258"/>
+  <use href="#hexBolt" x="875" y="258"/>
+
+  <!-- Header Label -->
+  <g class="mono">
+    <circle cx="114" cy="27" r="4" fill="#00F5D4">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="128" y="31" font-size="12" font-weight="700" fill="#E2E8F0" letter-spacing="1.5">
+      UNIT_ID: <tspan fill="url(#mechCycle)">ZEETREE11</tspan>
+      <tspan fill="#475569">  //  </tspan>
+      <tspan fill="#94A3B8">AGENT RUNTIME &amp; AI INFRA BUILDER</tspan>
+    </text>
+    <text x="790" y="31" text-anchor="end" font-size="10.5" fill="#64748B" letter-spacing="1">CHASSIS v2.4</text>
+  </g>
+
+  <!-- Rotating Interlocking Mechanical Gears (Right Telemetry Bay) -->
+  <g transform="translate(836, 128)">
+    <g>
+      <use href="#gearLarge"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <g transform="translate(808, 162)">
+    <g>
+      <use href="#gearSmall"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <!-- Vertical Hydraulic Gauge Bar -->
+  <rect x="822" y="188" width="28" height="58" rx="3" fill="#050811" stroke="#334155" stroke-width="1"/>
+  <rect x="826" y="218" width="20" height="24" rx="1.5" fill="url(#mechCycle)" fill-opacity="0.8">
+    <animate attributeName="height" values="14;44;26;48;14" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="y" values="228;198;216;194;228" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="836" y="260" text-anchor="middle" class="mono" font-size="8.5" fill="#64748B">CORE</text>
+
+  <!-- Section Tag -->
+  <text x="34" y="72" class="mono" font-size="11" font-weight="700" fill="#64748B" letter-spacing="1.8">
+    &gt;_ CORE_MODULES // FOCUS.SPEC
+  </text>
+  <line x1="274" y1="68" x2="778" y2="68" stroke="#1E293B" stroke-width="1.2" stroke-dasharray="6,4"/>
+
+  <!-- 4 Precision-Aligned Mecha Module Bays -->
+  <!-- MOD 01 -->
+  <g transform="translate(34, 84)">
+    <polygon points="0,0 732,0 744,10 744,38 10,38 0,28" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="28" fill="#00F5D4"/>
+    <rect x="14" y="8" width="66" height="22" rx="3" fill="#071B21" stroke="#00F5D4" stroke-width="1"/>
+    <text x="47" y="23" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00F5D4">MOD_01</text>
+    <text x="94" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">Agent Runtime &amp; Harness</text>
+    <line x1="336" y1="9" x2="336" y2="29" stroke="#334155" stroke-width="1"/>
+    <text x="352" y="23" class="sans" font-size="12.5" fill="#CBD5E1">状态与执行进程分离，崩溃可自愈恢复</text>
+    <rect x="706" y="14" width="24" height="10" rx="2" fill="#00F5D4" fill-opacity="0.25" stroke="#00F5D4" stroke-width="0.8"/>
+    <rect x="708" y="16" width="12" height="6" rx="1" fill="#00F5D4">
+      <animate attributeName="width" values="6;20;10;18;6" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- MOD 02 -->
+  <g transform="translate(34, 130)">
+    <polygon points="0,0 732,0 744,10 744,38 10,38 0,28" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="28" fill="#00BBF9"/>
+    <rect x="14" y="8" width="66" height="22" rx="3" fill="#07192B" stroke="#00BBF9" stroke-width="1"/>
+    <text x="47" y="23" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00BBF9">MOD_02</text>
+    <text x="94" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">Durable Memory &amp; Dream</text>
+    <line x1="336" y1="9" x2="336" y2="29" stroke="#334155" stroke-width="1"/>
+    <text x="352" y="23" class="sans" font-size="12.5" fill="#CBD5E1">逐字证据绑定、冲突裁决与空闲离线巩固</text>
+    <rect x="706" y="14" width="24" height="10" rx="2" fill="#00BBF9" fill-opacity="0.25" stroke="#00BBF9" stroke-width="0.8"/>
+    <rect x="708" y="16" width="14" height="6" rx="1" fill="#00BBF9">
+      <animate attributeName="width" values="18;8;20;10;18" dur="3.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- MOD 03 -->
+  <g transform="translate(34, 176)">
+    <polygon points="0,0 732,0 744,10 744,38 10,38 0,28" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="28" fill="#9B5DE5"/>
+    <rect x="14" y="8" width="66" height="22" rx="3" fill="#18102B" stroke="#9B5DE5" stroke-width="1"/>
+    <text x="47" y="23" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#C084FC">MOD_03</text>
+    <text x="94" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">Multi-Agent Orchestration</text>
+    <line x1="336" y1="9" x2="336" y2="29" stroke="#334155" stroke-width="1"/>
+    <text x="352" y="23" class="sans" font-size="12.5" fill="#CBD5E1">DAG 依赖调度、角色分权与异步交互体验</text>
+    <rect x="706" y="14" width="24" height="10" rx="2" fill="#9B5DE5" fill-opacity="0.25" stroke="#9B5DE5" stroke-width="0.8"/>
+    <rect x="708" y="16" width="10" height="6" rx="1" fill="#C084FC">
+      <animate attributeName="width" values="8;20;12;16;8" dur="2.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- MOD 04 -->
+  <g transform="translate(34, 222)">
+    <polygon points="0,0 732,0 744,10 744,38 10,38 0,28" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+    <rect x="0" y="0" width="5" height="28" fill="#F15BB5"/>
+    <rect x="14" y="8" width="66" height="22" rx="3" fill="#260E21" stroke="#F15BB5" stroke-width="1"/>
+    <text x="47" y="23" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#F472B6">MOD_04</text>
+    <text x="94" y="23" class="mono" font-size="13" font-weight="700" fill="#F8FAFC">Eval-Driven Engineering</text>
+    <line x1="336" y1="9" x2="336" y2="29" stroke="#334155" stroke-width="1"/>
+    <text x="352" y="23" class="sans" font-size="12.5" fill="#CBD5E1">用留出集与离线单测约束每一次改动</text>
+    <rect x="706" y="14" width="24" height="10" rx="2" fill="#F15BB5" fill-opacity="0.25" stroke="#F15BB5" stroke-width="0.8"/>
+    <rect x="708" y="16" width="16" height="6" rx="1" fill="#F472B6">
+      <animate attributeName="width" values="16;6;19;12;16" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

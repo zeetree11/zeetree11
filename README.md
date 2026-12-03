@@ -2,24 +2,9 @@
 
 ![zeetree11 Cyberpunk Banner](./assets/hero-cyber.svg)
 
-</div>
-
 <br/>
 
-```text
-┌─────────────────────────────────────────────────────────────────────────┐
-│  $ whoami                                                               │
-│  > zeetree11 — Agent Runtime & AI Infra Builder                         │
-│                                                                         │
-│  $ cat focus.txt                                                        │
-│  > [01] Agent Runtime & Harness   — 状态与执行分离，崩溃可恢复           │
-│  > [02] Durable Memory & Dream    — 逐字证据绑定、冲突裁决与离线巩固     │
-│  > [03] Multi-Agent Orchestration — DAG 调度、角色分权与异步交互         │
-│  > [04] Eval-Driven Engineering   — 用留出集与回归测试约束每一次改动     │
-└─────────────────────────────────────────────────────────────────────────┘
-```
-
-<div align="center">
+![zeetree11 Mechanical Focus Console](./assets/focus-mecha.svg)
 
 ![Neon Divider](./assets/divider-neon.svg)
 
